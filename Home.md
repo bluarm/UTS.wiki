@@ -1,0 +1,10 @@
+Welcome to the UTS wiki!
+![image](https://github.com/bluarm/UTS/assets/116656437/08156dee-fb63-4a05-a660-7c860269fa37)
+![image](https://github.com/bluarm/UTS/assets/116656437/d59dc385-7c0d-4571-a483-a2e0f4e210f6)
+![image](https://github.com/bluarm/UTS/assets/116656437/05070e2a-41cb-48e7-800e-e469712a9d82)
+![image](https://github.com/bluarm/UTS/assets/116656437/3fc86964-bdcf-4071-be99-274ab81d8e0a)
+![image](https://github.com/bluarm/UTS/assets/116656437/cc6b40c5-fb79-4b23-96ea-f58e0cd4e3a1)
+![image](https://github.com/bluarm/UTS/assets/116656437/c223798c-53e2-4575-9dae-a1da41c385f9)
+![image](https://github.com/bluarm/UTS/assets/116656437/051c7b8a-50cb-4650-9220-16393020b4e0)
+![image](https://github.com/bluarm/UTS/assets/116656437/58454489-8e24-4364-be32-ab0172d93517)
+![image](https://github.com/bluarm/UTS/assets/116656437/caf611ef-36af-4d63-96dc-ebaab6080903)
